@@ -1,0 +1,42 @@
+name: Metadatos (estado actual de las emisoras)
+
+on:
+  schedule:
+    - cron: '7,37 * * * *' # cada 30 min; la rama data se reescribe (un solo commit, sin historial que crezca)
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Consultar todas las emisoras ignorando la caché'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radio-data
+  cancel-in-progress: false
+
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --omit=optional
+      - run: bash scripts/publishing/restore-data.sh
+      - name: Actualizar metadatos vencidos (agrupados por servidor, con backoff)
+        env:
+          APP_ORIGIN: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          METADATA_CONCURRENCY: '24'
+          METADATA_MAX: '2500'
+          FORCE: ${{ inputs.force && '1' || '0' }}
+        run: npm run metadata
+      - name: Publicar rama data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/publishing/publish-data.sh

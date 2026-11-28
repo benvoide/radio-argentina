@@ -1,0 +1,49 @@
+{
+  "name": "radio-argentina",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Radio Argentina \u2014 Explorador inteligente de radios argentinas",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 4173",
+    "lint": "eslint .",
+    "typecheck": "tsc -b --noEmit",
+    "test": "vitest run",
+    "collect": "node scripts/collect.ts",
+    "verify-streams": "node scripts/verify-streams.ts",
+    "metadata": "node scripts/update-metadata.ts",
+    "poc": "node scripts/poc-report.ts",
+    "data:all": "npm run collect && npm run verify-streams && npm run metadata",
+    "test:playback": "node scripts/validation/browser-playback.ts",
+    "test:e2e": "node scripts/validation/e2e.ts"
+  },
+  "dependencies": {
+    "@tanstack/react-virtual": "^3.14.28",
+    "hls.js": "^1.7.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "fake-indexeddb": "^6.2.8",
+    "globals": "^17.14.0",
+    "playwright-core": "^1.65.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}

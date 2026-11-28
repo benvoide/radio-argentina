@@ -1,0 +1,65 @@
+name: CI y despliegue (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Type checking
+        run: npm run typecheck
+      - name: Tests
+        run: npm test
+      - name: Incluir la última instantánea de datos (rama data) como respaldo estático
+        run: bash scripts/publishing/restore-data.sh
+      - name: Build
+        env:
+          # Los datos dinámicos se leen de la rama `data` vía raw.githubusercontent.com (CORS abierto),
+          # así una actualización de metadatos NO requiere redeplegar el frontend.
+          VITE_DATA_URL: https://raw.githubusercontent.com/${{ github.repository }}/data/
+          PAGES_BASE: /radio-argentina/
+        run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: dist
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

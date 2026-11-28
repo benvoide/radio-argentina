@@ -1,0 +1,36 @@
+name: Verificación de streams
+
+on:
+  schedule:
+    - cron: '47 6 * * *' # diario (UTC), después del catálogo
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radio-data
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --omit=optional
+      - run: bash scripts/publishing/restore-data.sh
+      - name: Verificar streams (playlists, redirecciones, formato, HTTPS, CORS, ICY)
+        env:
+          APP_ORIGIN: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          VERIFY_CONCURRENCY: '32'
+          VERIFY_TIMEOUT_MS: '8000'
+        run: npm run verify-streams
+      - name: Publicar rama data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/publishing/publish-data.sh

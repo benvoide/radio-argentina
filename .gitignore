@@ -1,0 +1,18 @@
+node_modules
+dist
+.prev-data
+*.tmp-*
+screenshots
+.env
+.env.*
+.DS_Store
+# dumps crudos de investigación (grandes); se versionan los scripts .py
+research/*.json
+research/*.html
+research/*.txt
+research/*.csv
+research/*.log
+research/*.tgz
+research/*.tar.gz
+research/robots/
+research/__pycache__/

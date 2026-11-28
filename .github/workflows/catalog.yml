@@ -1,0 +1,32 @@
+name: Catálogo (descubrimiento y actualización)
+
+on:
+  schedule:
+    - cron: '17 6 * * *' # diario (UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write # solo para publicar la rama `data`
+
+concurrency:
+  group: radio-data # un único proceso de datos a la vez (evita catálogo/estados desincronizados)
+  cancel-in-progress: false
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --omit=optional
+      - run: bash scripts/publishing/restore-data.sh
+      - name: Recolectores (una fuente caída no detiene a las demás)
+        run: npm run collect
+      - name: Publicar rama data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/publishing/publish-data.sh

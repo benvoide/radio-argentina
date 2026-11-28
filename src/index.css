@@ -1,0 +1,165 @@
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Tokens del sistema Apple Music (shadcn.io/design/apple-music, fuente apple.com).
+ * Superficies pergamino / inmersión oscura, tinta #1d1d1f, Action Blue para foco,
+ * Music Red solo como acento de marca, radio 10px / 980px (píldora).
+ * El botón "Radio al azar" permanece verde a pedido del usuario.
+ * Tipografía: SF Pro si el sistema la tiene; si no, -apple-system / system-ui.
+ */
+:root {
+  color-scheme: light;
+  --am-canvas: #ffffff;
+  --am-parchment: #f5f5f7;
+  --am-pearl: #fafafc;
+  --am-cool: #e8e8ed;
+  --am-hairline: #d2d2d7;
+  --am-ink: #1d1d1f;
+  --am-ink-secondary: #6e6e73;
+  --am-ink-muted: #86868b;
+  --am-surface: #ffffff;
+  --am-elevated: #fafafc;
+  --am-fill: rgba(0, 0, 0, 0.04);
+  --am-fill-hover: rgba(0, 0, 0, 0.07);
+  --am-nav: rgba(250, 250, 252, 0.82);
+  --am-action: #0066cc;
+  --am-action-focus: #0071e3;
+  --am-brand: #fa243c;
+  --am-brand-deep: #d6143a;
+  --am-magenta: #ff4dc3;
+  --am-aubergine: #591962;
+  --am-random: #12a150;
+  --am-random-hover: #0e8c45;
+  --am-status-music-fg: #0c8a4c;
+  --am-status-music-bg: color-mix(in srgb, #0c8a4c 16%, transparent);
+  --am-status-music-ring: color-mix(in srgb, #0c8a4c 35%, transparent);
+  --am-status-program-fg: #0066cc;
+  --am-status-program-bg: color-mix(in srgb, #0066cc 14%, transparent);
+  --am-status-program-ring: color-mix(in srgb, #0066cc 35%, transparent);
+  --am-status-unknown-fg: #6e6e73;
+  --am-status-unknown-bg: color-mix(in srgb, #6e6e73 16%, transparent);
+  --am-status-unknown-ring: color-mix(in srgb, #6e6e73 35%, transparent);
+  --am-warning: #9a6b00;
+  --am-danger: #fa243c;
+}
+
+.dark {
+  color-scheme: dark;
+  --am-canvas: #000000;
+  --am-parchment: #000000;
+  --am-pearl: #1d1d1f;
+  --am-cool: #3a3a3c;
+  --am-hairline: #424245;
+  --am-ink: #f5f5f7;
+  --am-ink-secondary: #a1a1a6;
+  --am-ink-muted: #86868b;
+  --am-surface: #1d1d1f;
+  --am-elevated: #2c2c2e;
+  --am-fill: rgba(255, 255, 255, 0.08);
+  --am-fill-hover: rgba(255, 255, 255, 0.13);
+  --am-nav: rgba(29, 29, 31, 0.86);
+  --am-action: #2997ff;
+  --am-action-focus: #64b5ff;
+  --am-brand: #fa243c;
+  --am-brand-deep: #d6143a;
+  --am-random: #1fc16b;
+  --am-random-hover: #17a85c;
+  --am-status-music-fg: #34d399;
+  --am-status-music-bg: color-mix(in srgb, #34d399 16%, transparent);
+  --am-status-music-ring: color-mix(in srgb, #34d399 40%, transparent);
+  --am-status-program-fg: #64b5ff;
+  --am-status-program-bg: color-mix(in srgb, #2997ff 18%, transparent);
+  --am-status-program-ring: color-mix(in srgb, #2997ff 40%, transparent);
+  --am-status-unknown-fg: #a1a1a6;
+  --am-status-unknown-bg: color-mix(in srgb, #86868b 18%, transparent);
+  --am-status-unknown-ring: color-mix(in srgb, #86868b 40%, transparent);
+  --am-warning: #e8b84a;
+  --am-danger: #ff453a;
+}
+
+@theme inline {
+  --font-sans: "SF Pro Text", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-display: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+
+  --color-canvas: var(--am-canvas);
+  --color-parchment: var(--am-parchment);
+  --color-pearl: var(--am-pearl);
+  --color-cool: var(--am-cool);
+  --color-hairline: var(--am-hairline);
+  --color-ink: var(--am-ink);
+  --color-ink-secondary: var(--am-ink-secondary);
+  --color-ink-muted: var(--am-ink-muted);
+  --color-surface: var(--am-surface);
+  --color-elevated: var(--am-elevated);
+  --color-fill: var(--am-fill);
+  --color-fill-hover: var(--am-fill-hover);
+  --color-nav: var(--am-nav);
+  --color-action: var(--am-action);
+  --color-action-focus: var(--am-action-focus);
+  --color-brand: var(--am-brand);
+  --color-brand-deep: var(--am-brand-deep);
+  --color-random: var(--am-random);
+  --color-random-hover: var(--am-random-hover);
+  --color-status-music-fg: var(--am-status-music-fg);
+  --color-status-music-bg: var(--am-status-music-bg);
+  --color-status-music-ring: var(--am-status-music-ring);
+  --color-status-program-fg: var(--am-status-program-fg);
+  --color-status-program-bg: var(--am-status-program-bg);
+  --color-status-program-ring: var(--am-status-program-ring);
+  --color-status-unknown-fg: var(--am-status-unknown-fg);
+  --color-status-unknown-bg: var(--am-status-unknown-bg);
+  --color-status-unknown-ring: var(--am-status-unknown-ring);
+  --color-warning: var(--am-warning);
+  --color-danger: var(--am-danger);
+
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 30px;
+  --radius-xl: 36px;
+  --radius-pill: 980px;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: var(--am-parchment);
+  color: var(--am-ink);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.47;
+  letter-spacing: -0.374px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+::selection {
+  background: color-mix(in srgb, var(--am-brand) 28%, transparent);
+}
+:focus-visible {
+  outline: 2px solid var(--am-action-focus);
+  outline-offset: 2px;
+}
+input[type='range'] {
+  accent-color: var(--am-random);
+}
+.am-press:active {
+  transform: scale(0.95);
+}
+.am-brand-line {
+  height: 2px;
+  background: radial-gradient(120% 180% at 20% 50%, #fa243c 0%, #ff4dc3 46%, #591962 100%);
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .am-press:active {
+    transform: none;
+  }
+}
