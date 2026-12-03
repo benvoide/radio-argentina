@@ -1,0 +1,27 @@
+{
+  "app": "radio-argentina",
+  "catalogVersion": "cbee91f2a02a",
+  "statusVersion": "29186878fdbc",
+  "generatedAt": "2026-12-03T08:19:11.720Z",
+  "catalogGeneratedAt": "2026-12-03T07:33:35.802Z",
+  "statusGeneratedAt": "2026-12-02T18:29:17.861Z",
+  "stationCount": 1901,
+  "files": {
+    "stations.json": {
+      "sha256": "cbee91f2a02a479a7aa4669fdf8a53a13d2f67a215b4f33a121235baeabac8f0",
+      "bytes": 1364939
+    },
+    "status.json": {
+      "sha256": "29186878fdbcc62b0d844356f0112aadd9cc5818a47c0e29abe981d1cbd418e9",
+      "bytes": 608983
+    },
+    "metadata-capabilities.json": {
+      "sha256": "ece4d7809da2fc8110d140ea33b126b29fd3f8205bf71155c4f215e958b293bd",
+      "bytes": 740338
+    },
+    "station-format.json": {
+      "sha256": "b01b5f67848d39813359a88c7bb386568e6171e43ce582d93c7507e9c9c1c0ab",
+      "bytes": 870475
+    }
+  }
+}

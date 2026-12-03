@@ -1,0 +1,2522 @@
+{
+ "ar-1089d9cc27": {
+  "sourceUrl": "https://www.la1420.com.ar/programacion",
+  "checkedAt": "2026-11-28T22:42:29Z",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "note": "Grilla publicada por la emisora; indica qué debería estar en el aire, no confirma el contenido actual (mostrar como \"según grilla\").",
+  "programs": [
+   {
+    "name": "Vamo a calmarno",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "06:00",
+    "end": "08:00",
+    "hosts": [
+     "Diego Iglesias",
+     "Julian Marini"
+    ]
+   },
+   {
+    "name": "Y ahora quien podrá ayudarnos?",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "08:00",
+    "end": "11:30",
+    "hosts": [
+     "Ernesto Tenembaum"
+    ]
+   },
+   {
+    "name": "El pase",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "11:30",
+    "end": "12:00",
+    "hosts": [
+     "Ernesto",
+     "Rey"
+    ]
+   },
+   {
+    "name": "La inmensa minoría",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "12:00",
+    "end": "14:00",
+    "hosts": [
+     "Reynaldo Sietecase"
+    ]
+   },
+   {
+    "name": "Noticias con Vos",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "14:00",
+    "end": "15:00",
+    "hosts": [
+     "Noemi Cazanave"
+    ]
+   },
+   {
+    "name": "Esto no tiene nombre",
+    "days": [
+     "mon",
+     "thu",
+     "fri"
+    ],
+    "start": "15:00",
+    "end": "17:00",
+    "hosts": [
+     "Vinchu Rivera"
+    ]
+   }
+  ]
+ },
+ "ar-b77f29c6e4": {
+  "sourceUrl": "https://www.radio10.com.ar/contenidos/programacion.html",
+  "checkedAt": "2026-11-28T22:42:29Z",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "note": "Grilla publicada por la emisora; indica qué debería estar en el aire, no confirma el contenido actual (mostrar como \"según grilla\").",
+  "programs": [
+   {
+    "name": "La medianoche",
+    "days": [
+     "sat"
+    ],
+    "start": "00:00",
+    "end": "02:00",
+    "hosts": [
+     "Carlos Polimeni"
+    ]
+   },
+   {
+    "name": "Despiertos",
+    "days": [
+     "sat"
+    ],
+    "start": "02:00",
+    "end": "06:00",
+    "hosts": [
+     "Sergio Marino"
+    ]
+   },
+   {
+    "name": "Bien Levantado",
+    "days": [
+     "sat"
+    ],
+    "start": "06:00",
+    "end": "07:00",
+    "hosts": [
+     "Antonio Novas"
+    ]
+   },
+   {
+    "name": "Secreto De Sumario",
+    "days": [
+     "sat"
+    ],
+    "start": "07:00",
+    "end": "10:00",
+    "hosts": [
+     "Darío Villarruel"
+    ]
+   },
+   {
+    "name": "Buen día Argentina",
+    "days": [
+     "sat"
+    ],
+    "start": "10:00",
+    "end": "12:00",
+    "hosts": [
+     "Franco Bagnato"
+    ]
+   },
+   {
+    "name": "Fenómeno barrial",
+    "days": [
+     "sat"
+    ],
+    "start": "12:00",
+    "end": "15:00",
+    "hosts": [
+     "Juan Di Natale"
+    ]
+   },
+   {
+    "name": "Vida de sábado",
+    "days": [
+     "sat"
+    ],
+    "start": "15:00",
+    "end": "18:00",
+    "hosts": [
+     "Pablo Ladaga"
+    ]
+   },
+   {
+    "name": "Las Palabras y las Cosas",
+    "days": [
+     "sat"
+    ],
+    "start": "18:00",
+    "end": "21:00",
+    "hosts": [
+     "Marcos Cittadini"
+    ]
+   },
+   {
+    "name": "Que noche Teté",
+    "days": [
+     "sat"
+    ],
+    "start": "21:00",
+    "end": "00:00",
+    "hosts": [
+     "Teté Coustarot"
+    ]
+   },
+   {
+    "name": "La medianoche",
+    "days": [
+     "sun"
+    ],
+    "start": "00:00",
+    "end": "02:00",
+    "hosts": [
+     "Carlos Polimeni"
+    ]
+   },
+   {
+    "name": "Despiertos",
+    "days": [
+     "sun"
+    ],
+    "start": "02:00",
+    "end": "06:00",
+    "hosts": [
+     "Sergio Marino"
+    ]
+   },
+   {
+    "name": "Bien Levantado",
+    "days": [
+     "sun"
+    ],
+    "start": "06:00",
+    "end": "07:00",
+    "hosts": [
+     "Antonio Novas"
+    ]
+   },
+   {
+    "name": "Secreto De Sumario",
+    "days": [
+     "sun"
+    ],
+    "start": "07:00",
+    "end": "10:00",
+    "hosts": [
+     "Darío Villarruel"
+    ]
+   },
+   {
+    "name": "Buen día Argentina",
+    "days": [
+     "sun"
+    ],
+    "start": "10:00",
+    "end": "12:00",
+    "hosts": [
+     "Franco Bagnato"
+    ]
+   },
+   {
+    "name": "La hora referí",
+    "days": [
+     "sun"
+    ],
+    "start": "12:00",
+    "end": "14:00",
+    "hosts": [
+     "Daniel Dátola"
+    ]
+   },
+   {
+    "name": "Esquina de Radio",
+    "days": [
+     "sun"
+    ],
+    "start": "14:00",
+    "end": "17:00",
+    "hosts": [
+     "Sofia Caram"
+    ]
+   },
+   {
+    "name": "Alguien tiene que ceder",
+    "days": [
+     "sun"
+    ],
+    "start": "17:00",
+    "end": "19:00",
+    "hosts": [
+     "Rosario Ayerdi"
+    ]
+   },
+   {
+    "name": "Rayos X",
+    "days": [
+     "sun"
+    ],
+    "start": "19:00",
+    "end": "22:00",
+    "hosts": [
+     "Tuny Kollmann"
+    ]
+   },
+   {
+    "name": "Un domingo de aquellos",
+    "days": [
+     "sun"
+    ],
+    "start": "22:00",
+    "end": "00:00",
+    "hosts": [
+     "Nora Acosta",
+     "Marcelo Etcheverry"
+    ]
+   },
+   {
+    "name": "Mejor ahora",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "00:00",
+    "end": "04:00",
+    "hosts": [
+     "Jorge Pizarro"
+    ]
+   },
+   {
+    "name": "Siempre Noticias",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "04:00",
+    "end": "06:00",
+    "hosts": [
+     "Marcelo Pérez Fantoni"
+    ]
+   },
+   {
+    "name": "Mañana Sylvestre",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "06:00",
+    "end": "10:00",
+    "hosts": [
+     "Gustavo Sylvestre"
+    ]
+   },
+   {
+    "name": "Todo es posible",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "10:00",
+    "end": "13:00",
+    "hosts": [
+     "Pablo Duggan"
+    ]
+   },
+   {
+    "name": "El Amor es Más Fuerte",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "13:00",
+    "end": "15:00",
+    "hosts": [
+     "Nancy Pazos"
+    ]
+   },
+   {
+    "name": "No Se Desesperen",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "15:00",
+    "end": "18:00",
+    "hosts": [
+     "Fernando Borroni"
+    ]
+   },
+   {
+    "name": "Un día perfecto",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "18:00",
+    "end": "20:00",
+    "hosts": [
+     "Juan Amorin"
+    ]
+   },
+   {
+    "name": "Feudalísima",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "20:00",
+    "end": "22:00",
+    "hosts": [
+     "Marcela Feudale"
+    ]
+   },
+   {
+    "name": "Esto es todo amigos",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "22:00",
+    "end": "00:00",
+    "hosts": [
+     "Luciano Galende"
+    ]
+   },
+   {
+    "name": "Mejor ahora",
+    "days": [
+     "fri"
+    ],
+    "start": "00:00",
+    "end": "04:00",
+    "hosts": [
+     "Jorge Pizarro"
+    ]
+   },
+   {
+    "name": "Siempre Noticias",
+    "days": [
+     "fri"
+    ],
+    "start": "04:00",
+    "end": "06:00",
+    "hosts": [
+     "Marcelo Pérez Fantoni"
+    ]
+   },
+   {
+    "name": "Mañana Sylvestre",
+    "days": [
+     "fri"
+    ],
+    "start": "06:00",
+    "end": "10:00",
+    "hosts": [
+     "Gustavo Sylvestre"
+    ]
+   },
+   {
+    "name": "Todo es posible",
+    "days": [
+     "fri"
+    ],
+    "start": "10:00",
+    "end": "13:00",
+    "hosts": [
+     "Pablo Duggan"
+    ]
+   },
+   {
+    "name": "El Amor es Más Fuerte",
+    "days": [
+     "fri"
+    ],
+    "start": "13:00",
+    "end": "15:00",
+    "hosts": [
+     "Nancy Pazos"
+    ]
+   },
+   {
+    "name": "No Se Desesperen",
+    "days": [
+     "fri"
+    ],
+    "start": "15:00",
+    "end": "18:00",
+    "hosts": [
+     "Fernando Borroni"
+    ]
+   },
+   {
+    "name": "Un día perfecto",
+    "days": [
+     "fri"
+    ],
+    "start": "18:00",
+    "end": "20:00",
+    "hosts": [
+     "Juan Amorin"
+    ]
+   },
+   {
+    "name": "TM - Todo Magallanes",
+    "days": [
+     "fri"
+    ],
+    "start": "20:00",
+    "end": "22:00",
+    "hosts": [
+     "Damián \"Árabe\" Ramil"
+    ]
+   },
+   {
+    "name": "Esto es todo amigos",
+    "days": [
+     "fri"
+    ],
+    "start": "22:00",
+    "end": "00:00",
+    "hosts": [
+     "Luciano Galende"
+    ]
+   }
+  ]
+ },
+ "ar-e34a65de9b": {
+  "sourceUrl": "https://www.radio10.com.ar/contenidos/programacion.html",
+  "checkedAt": "2026-11-28T22:42:29Z",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "note": "Grilla publicada por la emisora; indica qué debería estar en el aire, no confirma el contenido actual (mostrar como \"según grilla\").",
+  "programs": [
+   {
+    "name": "La medianoche",
+    "days": [
+     "sat"
+    ],
+    "start": "00:00",
+    "end": "02:00",
+    "hosts": [
+     "Carlos Polimeni"
+    ]
+   },
+   {
+    "name": "Despiertos",
+    "days": [
+     "sat"
+    ],
+    "start": "02:00",
+    "end": "06:00",
+    "hosts": [
+     "Sergio Marino"
+    ]
+   },
+   {
+    "name": "Bien Levantado",
+    "days": [
+     "sat"
+    ],
+    "start": "06:00",
+    "end": "07:00",
+    "hosts": [
+     "Antonio Novas"
+    ]
+   },
+   {
+    "name": "Secreto De Sumario",
+    "days": [
+     "sat"
+    ],
+    "start": "07:00",
+    "end": "10:00",
+    "hosts": [
+     "Darío Villarruel"
+    ]
+   },
+   {
+    "name": "Buen día Argentina",
+    "days": [
+     "sat"
+    ],
+    "start": "10:00",
+    "end": "12:00",
+    "hosts": [
+     "Franco Bagnato"
+    ]
+   },
+   {
+    "name": "Fenómeno barrial",
+    "days": [
+     "sat"
+    ],
+    "start": "12:00",
+    "end": "15:00",
+    "hosts": [
+     "Juan Di Natale"
+    ]
+   },
+   {
+    "name": "Vida de sábado",
+    "days": [
+     "sat"
+    ],
+    "start": "15:00",
+    "end": "18:00",
+    "hosts": [
+     "Pablo Ladaga"
+    ]
+   },
+   {
+    "name": "Las Palabras y las Cosas",
+    "days": [
+     "sat"
+    ],
+    "start": "18:00",
+    "end": "21:00",
+    "hosts": [
+     "Marcos Cittadini"
+    ]
+   },
+   {
+    "name": "Que noche Teté",
+    "days": [
+     "sat"
+    ],
+    "start": "21:00",
+    "end": "00:00",
+    "hosts": [
+     "Teté Coustarot"
+    ]
+   },
+   {
+    "name": "La medianoche",
+    "days": [
+     "sun"
+    ],
+    "start": "00:00",
+    "end": "02:00",
+    "hosts": [
+     "Carlos Polimeni"
+    ]
+   },
+   {
+    "name": "Despiertos",
+    "days": [
+     "sun"
+    ],
+    "start": "02:00",
+    "end": "06:00",
+    "hosts": [
+     "Sergio Marino"
+    ]
+   },
+   {
+    "name": "Bien Levantado",
+    "days": [
+     "sun"
+    ],
+    "start": "06:00",
+    "end": "07:00",
+    "hosts": [
+     "Antonio Novas"
+    ]
+   },
+   {
+    "name": "Secreto De Sumario",
+    "days": [
+     "sun"
+    ],
+    "start": "07:00",
+    "end": "10:00",
+    "hosts": [
+     "Darío Villarruel"
+    ]
+   },
+   {
+    "name": "Buen día Argentina",
+    "days": [
+     "sun"
+    ],
+    "start": "10:00",
+    "end": "12:00",
+    "hosts": [
+     "Franco Bagnato"
+    ]
+   },
+   {
+    "name": "La hora referí",
+    "days": [
+     "sun"
+    ],
+    "start": "12:00",
+    "end": "14:00",
+    "hosts": [
+     "Daniel Dátola"
+    ]
+   },
+   {
+    "name": "Esquina de Radio",
+    "days": [
+     "sun"
+    ],
+    "start": "14:00",
+    "end": "17:00",
+    "hosts": [
+     "Sofia Caram"
+    ]
+   },
+   {
+    "name": "Alguien tiene que ceder",
+    "days": [
+     "sun"
+    ],
+    "start": "17:00",
+    "end": "19:00",
+    "hosts": [
+     "Rosario Ayerdi"
+    ]
+   },
+   {
+    "name": "Rayos X",
+    "days": [
+     "sun"
+    ],
+    "start": "19:00",
+    "end": "22:00",
+    "hosts": [
+     "Tuny Kollmann"
+    ]
+   },
+   {
+    "name": "Un domingo de aquellos",
+    "days": [
+     "sun"
+    ],
+    "start": "22:00",
+    "end": "00:00",
+    "hosts": [
+     "Nora Acosta",
+     "Marcelo Etcheverry"
+    ]
+   },
+   {
+    "name": "Mejor ahora",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "00:00",
+    "end": "04:00",
+    "hosts": [
+     "Jorge Pizarro"
+    ]
+   },
+   {
+    "name": "Siempre Noticias",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "04:00",
+    "end": "06:00",
+    "hosts": [
+     "Marcelo Pérez Fantoni"
+    ]
+   },
+   {
+    "name": "Mañana Sylvestre",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "06:00",
+    "end": "10:00",
+    "hosts": [
+     "Gustavo Sylvestre"
+    ]
+   },
+   {
+    "name": "Todo es posible",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "10:00",
+    "end": "13:00",
+    "hosts": [
+     "Pablo Duggan"
+    ]
+   },
+   {
+    "name": "El Amor es Más Fuerte",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "13:00",
+    "end": "15:00",
+    "hosts": [
+     "Nancy Pazos"
+    ]
+   },
+   {
+    "name": "No Se Desesperen",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "15:00",
+    "end": "18:00",
+    "hosts": [
+     "Fernando Borroni"
+    ]
+   },
+   {
+    "name": "Un día perfecto",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "18:00",
+    "end": "20:00",
+    "hosts": [
+     "Juan Amorin"
+    ]
+   },
+   {
+    "name": "Feudalísima",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "20:00",
+    "end": "22:00",
+    "hosts": [
+     "Marcela Feudale"
+    ]
+   },
+   {
+    "name": "Esto es todo amigos",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "22:00",
+    "end": "00:00",
+    "hosts": [
+     "Luciano Galende"
+    ]
+   },
+   {
+    "name": "Mejor ahora",
+    "days": [
+     "fri"
+    ],
+    "start": "00:00",
+    "end": "04:00",
+    "hosts": [
+     "Jorge Pizarro"
+    ]
+   },
+   {
+    "name": "Siempre Noticias",
+    "days": [
+     "fri"
+    ],
+    "start": "04:00",
+    "end": "06:00",
+    "hosts": [
+     "Marcelo Pérez Fantoni"
+    ]
+   },
+   {
+    "name": "Mañana Sylvestre",
+    "days": [
+     "fri"
+    ],
+    "start": "06:00",
+    "end": "10:00",
+    "hosts": [
+     "Gustavo Sylvestre"
+    ]
+   },
+   {
+    "name": "Todo es posible",
+    "days": [
+     "fri"
+    ],
+    "start": "10:00",
+    "end": "13:00",
+    "hosts": [
+     "Pablo Duggan"
+    ]
+   },
+   {
+    "name": "El Amor es Más Fuerte",
+    "days": [
+     "fri"
+    ],
+    "start": "13:00",
+    "end": "15:00",
+    "hosts": [
+     "Nancy Pazos"
+    ]
+   },
+   {
+    "name": "No Se Desesperen",
+    "days": [
+     "fri"
+    ],
+    "start": "15:00",
+    "end": "18:00",
+    "hosts": [
+     "Fernando Borroni"
+    ]
+   },
+   {
+    "name": "Un día perfecto",
+    "days": [
+     "fri"
+    ],
+    "start": "18:00",
+    "end": "20:00",
+    "hosts": [
+     "Juan Amorin"
+    ]
+   },
+   {
+    "name": "TM - Todo Magallanes",
+    "days": [
+     "fri"
+    ],
+    "start": "20:00",
+    "end": "22:00",
+    "hosts": [
+     "Damián \"Árabe\" Ramil"
+    ]
+   },
+   {
+    "name": "Esto es todo amigos",
+    "days": [
+     "fri"
+    ],
+    "start": "22:00",
+    "end": "00:00",
+    "hosts": [
+     "Luciano Galende"
+    ]
+   }
+  ]
+ },
+ "ar-18449fc96b": {
+  "sourceUrl": "https://www.lared.am/grilla",
+  "checkedAt": "2026-11-28T22:42:29Z",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "note": "Grilla publicada por la emisora; indica qué debería estar en el aire, no confirma el contenido actual (mostrar como \"según grilla\").",
+  "programs": [
+   {
+    "name": "Aca Hay Buen Futbol",
+    "days": [
+     "sat"
+    ],
+    "start": "00:00",
+    "end": "02:00",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "Otras Pasiones",
+    "days": [
+     "sat"
+    ],
+    "start": "02:00",
+    "end": "05:00",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "Reporter 910 Fin De Semana",
+    "days": [
+     "sat"
+    ],
+    "start": "05:00",
+    "end": "06:00",
+    "hosts": [
+     "Silvia Brandimarte"
+    ]
+   },
+   {
+    "name": "La Red Rural",
+    "days": [
+     "sat"
+    ],
+    "start": "06:00",
+    "end": "08:00",
+    "hosts": [
+     "Marcos Lopez Arriazu"
+    ]
+   },
+   {
+    "name": "Foja Cero",
+    "days": [
+     "sat"
+    ],
+    "start": "08:00",
+    "end": "10:00",
+    "hosts": [
+     "Facundo Pastor"
+    ]
+   },
+   {
+    "name": "Marca De Radio",
+    "days": [
+     "sat"
+    ],
+    "start": "10:00",
+    "end": "13:00",
+    "hosts": [
+     "Eduardo Aliverti"
+    ]
+   },
+   {
+    "name": "Conectados Un Programa De Fadeeac",
+    "days": [
+     "sat"
+    ],
+    "start": "13:00",
+    "end": "15:00"
+   },
+   {
+    "name": "Mundo Ascenso",
+    "days": [
+     "sat"
+    ],
+    "start": "15:00",
+    "end": "16:00",
+    "hosts": [
+     "Daniel Baretto"
+    ]
+   },
+   {
+    "name": "Futbol De Primera",
+    "days": [
+     "sat"
+    ],
+    "start": "16:00",
+    "end": "19:30",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "Futbol De Primera",
+    "days": [
+     "sat"
+    ],
+    "start": "19:30",
+    "end": "21:45",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "Futbol De Primera",
+    "days": [
+     "sat"
+    ],
+    "start": "21:45",
+    "end": "00:00",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "El Magazine Por La Red",
+    "days": [
+     "sun"
+    ],
+    "start": "00:00",
+    "end": "02:00",
+    "hosts": [
+     "Fabio Vallejo y Leo Rossi"
+    ]
+   },
+   {
+    "name": "El Alargue De Fin De Semana",
+    "days": [
+     "sun"
+    ],
+    "start": "02:00",
+    "end": "05:00",
+    "hosts": [
+     "Santiago Cantenys"
+    ]
+   },
+   {
+    "name": "Reporter 910 Fin De Semana",
+    "days": [
+     "sun"
+    ],
+    "start": "05:00",
+    "end": "06:00",
+    "hosts": [
+     "Silvia Brandimarte"
+    ]
+   },
+   {
+    "name": "Pymes Por Radio La Red",
+    "days": [
+     "sun"
+    ],
+    "start": "06:00",
+    "end": "08:00",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "Empezando El Dia",
+    "days": [
+     "sun"
+    ],
+    "start": "08:00",
+    "end": "10:00",
+    "hosts": [
+     "Mariana Contartessi"
+    ]
+   },
+   {
+    "name": "Domingo 910",
+    "days": [
+     "sun"
+    ],
+    "start": "10:00",
+    "end": "13:00",
+    "hosts": [
+     "Nacho Goano"
+    ]
+   },
+   {
+    "name": "Un Buen Domingo",
+    "days": [
+     "sun"
+    ],
+    "start": "13:00",
+    "end": "16:00",
+    "hosts": [
+     "Walter Nelson"
+    ]
+   },
+   {
+    "name": "Futbol De Primera",
+    "days": [
+     "sun"
+    ],
+    "start": "16:00",
+    "end": "19:30",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "Futbol De Primera",
+    "days": [
+     "sun"
+    ],
+    "start": "19:30",
+    "end": "00:00",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "Puro Boxeo",
+    "days": [
+     "mon"
+    ],
+    "start": "00:00",
+    "end": "02:00",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "El Alargue",
+    "days": [
+     "mon"
+    ],
+    "start": "02:00",
+    "end": "05:00",
+    "hosts": [
+     "Cali Fidalgo"
+    ]
+   },
+   {
+    "name": "Reporter 910",
+    "days": [
+     "mon"
+    ],
+    "start": "05:00",
+    "end": "06:00",
+    "hosts": [
+     "Eduardo Battaglia"
+    ]
+   },
+   {
+    "name": "Vilouta 910",
+    "days": [
+     "mon"
+    ],
+    "start": "06:00",
+    "end": "09:00",
+    "hosts": [
+     "Paulo Vilouta"
+    ]
+   },
+   {
+    "name": "Toti 910",
+    "days": [
+     "mon"
+    ],
+    "start": "09:00",
+    "end": "12:00",
+    "hosts": [
+     "Toti Pasman"
+    ]
+   },
+   {
+    "name": "Lopez 910",
+    "days": [
+     "mon"
+    ],
+    "start": "12:00",
+    "end": "14:00",
+    "hosts": [
+     "Gustavo Lopez"
+    ]
+   },
+   {
+    "name": "Mp 910",
+    "days": [
+     "mon"
+    ],
+    "start": "14:00",
+    "end": "16:00",
+    "hosts": [
+     "Marcelo Palacios"
+    ]
+   },
+   {
+    "name": "Pastor 910",
+    "days": [
+     "mon"
+    ],
+    "start": "16:00",
+    "end": "18:00",
+    "hosts": [
+     "Facundo Pastor"
+    ]
+   },
+   {
+    "name": "Un Buen Momento",
+    "days": [
+     "mon"
+    ],
+    "start": "18:00",
+    "end": "21:00",
+    "hosts": [
+     "Marcelo Palacios"
+    ]
+   },
+   {
+    "name": "Futbol 910",
+    "days": [
+     "mon"
+    ],
+    "start": "21:00",
+    "end": "00:00",
+    "hosts": [
+     "Hugo Balassone"
+    ]
+   },
+   {
+    "name": "Aca Hay Buen Futbol",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "00:00",
+    "end": "02:00",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "El Alargue",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "02:00",
+    "end": "05:00",
+    "hosts": [
+     "Cali Fidalgo"
+    ]
+   },
+   {
+    "name": "Reporter 910",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "05:00",
+    "end": "06:00",
+    "hosts": [
+     "Eduardo Battaglia"
+    ]
+   },
+   {
+    "name": "Vilouta 910",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "06:00",
+    "end": "09:00",
+    "hosts": [
+     "Paulo Vilouta"
+    ]
+   },
+   {
+    "name": "Toti 910",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "09:00",
+    "end": "12:00",
+    "hosts": [
+     "Toti Pasman"
+    ]
+   },
+   {
+    "name": "Lopez 910",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "12:00",
+    "end": "14:00",
+    "hosts": [
+     "Gustavo Lopez"
+    ]
+   },
+   {
+    "name": "Mp 910",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "14:00",
+    "end": "16:00",
+    "hosts": [
+     "Marcelo Palacios"
+    ]
+   },
+   {
+    "name": "Pastor 910",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "16:00",
+    "end": "18:00",
+    "hosts": [
+     "Facundo Pastor"
+    ]
+   },
+   {
+    "name": "Un Buen Momento",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "18:00",
+    "end": "21:00",
+    "hosts": [
+     "Marcelo Palacios"
+    ]
+   },
+   {
+    "name": "Futbol 910",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "21:00",
+    "end": "00:00",
+    "hosts": [
+     "Hugo Balassone"
+    ]
+   }
+  ]
+ },
+ "ar-36e877e902": {
+  "sourceUrl": "https://www.lared.am/grilla",
+  "checkedAt": "2026-11-28T22:42:29Z",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "note": "Grilla publicada por la emisora; indica qué debería estar en el aire, no confirma el contenido actual (mostrar como \"según grilla\").",
+  "programs": [
+   {
+    "name": "Aca Hay Buen Futbol",
+    "days": [
+     "sat"
+    ],
+    "start": "00:00",
+    "end": "02:00",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "Otras Pasiones",
+    "days": [
+     "sat"
+    ],
+    "start": "02:00",
+    "end": "05:00",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "Reporter 910 Fin De Semana",
+    "days": [
+     "sat"
+    ],
+    "start": "05:00",
+    "end": "06:00",
+    "hosts": [
+     "Silvia Brandimarte"
+    ]
+   },
+   {
+    "name": "La Red Rural",
+    "days": [
+     "sat"
+    ],
+    "start": "06:00",
+    "end": "08:00",
+    "hosts": [
+     "Marcos Lopez Arriazu"
+    ]
+   },
+   {
+    "name": "Foja Cero",
+    "days": [
+     "sat"
+    ],
+    "start": "08:00",
+    "end": "10:00",
+    "hosts": [
+     "Facundo Pastor"
+    ]
+   },
+   {
+    "name": "Marca De Radio",
+    "days": [
+     "sat"
+    ],
+    "start": "10:00",
+    "end": "13:00",
+    "hosts": [
+     "Eduardo Aliverti"
+    ]
+   },
+   {
+    "name": "Conectados Un Programa De Fadeeac",
+    "days": [
+     "sat"
+    ],
+    "start": "13:00",
+    "end": "15:00"
+   },
+   {
+    "name": "Mundo Ascenso",
+    "days": [
+     "sat"
+    ],
+    "start": "15:00",
+    "end": "16:00",
+    "hosts": [
+     "Daniel Baretto"
+    ]
+   },
+   {
+    "name": "Futbol De Primera",
+    "days": [
+     "sat"
+    ],
+    "start": "16:00",
+    "end": "19:30",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "Futbol De Primera",
+    "days": [
+     "sat"
+    ],
+    "start": "19:30",
+    "end": "21:45",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "Futbol De Primera",
+    "days": [
+     "sat"
+    ],
+    "start": "21:45",
+    "end": "00:00",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "El Magazine Por La Red",
+    "days": [
+     "sun"
+    ],
+    "start": "00:00",
+    "end": "02:00",
+    "hosts": [
+     "Fabio Vallejo y Leo Rossi"
+    ]
+   },
+   {
+    "name": "El Alargue De Fin De Semana",
+    "days": [
+     "sun"
+    ],
+    "start": "02:00",
+    "end": "05:00",
+    "hosts": [
+     "Santiago Cantenys"
+    ]
+   },
+   {
+    "name": "Reporter 910 Fin De Semana",
+    "days": [
+     "sun"
+    ],
+    "start": "05:00",
+    "end": "06:00",
+    "hosts": [
+     "Silvia Brandimarte"
+    ]
+   },
+   {
+    "name": "Pymes Por Radio La Red",
+    "days": [
+     "sun"
+    ],
+    "start": "06:00",
+    "end": "08:00",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "Empezando El Dia",
+    "days": [
+     "sun"
+    ],
+    "start": "08:00",
+    "end": "10:00",
+    "hosts": [
+     "Mariana Contartessi"
+    ]
+   },
+   {
+    "name": "Domingo 910",
+    "days": [
+     "sun"
+    ],
+    "start": "10:00",
+    "end": "13:00",
+    "hosts": [
+     "Nacho Goano"
+    ]
+   },
+   {
+    "name": "Un Buen Domingo",
+    "days": [
+     "sun"
+    ],
+    "start": "13:00",
+    "end": "16:00",
+    "hosts": [
+     "Walter Nelson"
+    ]
+   },
+   {
+    "name": "Futbol De Primera",
+    "days": [
+     "sun"
+    ],
+    "start": "16:00",
+    "end": "19:30",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "Futbol De Primera",
+    "days": [
+     "sun"
+    ],
+    "start": "19:30",
+    "end": "00:00",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "Puro Boxeo",
+    "days": [
+     "mon"
+    ],
+    "start": "00:00",
+    "end": "02:00",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "El Alargue",
+    "days": [
+     "mon"
+    ],
+    "start": "02:00",
+    "end": "05:00",
+    "hosts": [
+     "Cali Fidalgo"
+    ]
+   },
+   {
+    "name": "Reporter 910",
+    "days": [
+     "mon"
+    ],
+    "start": "05:00",
+    "end": "06:00",
+    "hosts": [
+     "Eduardo Battaglia"
+    ]
+   },
+   {
+    "name": "Vilouta 910",
+    "days": [
+     "mon"
+    ],
+    "start": "06:00",
+    "end": "09:00",
+    "hosts": [
+     "Paulo Vilouta"
+    ]
+   },
+   {
+    "name": "Toti 910",
+    "days": [
+     "mon"
+    ],
+    "start": "09:00",
+    "end": "12:00",
+    "hosts": [
+     "Toti Pasman"
+    ]
+   },
+   {
+    "name": "Lopez 910",
+    "days": [
+     "mon"
+    ],
+    "start": "12:00",
+    "end": "14:00",
+    "hosts": [
+     "Gustavo Lopez"
+    ]
+   },
+   {
+    "name": "Mp 910",
+    "days": [
+     "mon"
+    ],
+    "start": "14:00",
+    "end": "16:00",
+    "hosts": [
+     "Marcelo Palacios"
+    ]
+   },
+   {
+    "name": "Pastor 910",
+    "days": [
+     "mon"
+    ],
+    "start": "16:00",
+    "end": "18:00",
+    "hosts": [
+     "Facundo Pastor"
+    ]
+   },
+   {
+    "name": "Un Buen Momento",
+    "days": [
+     "mon"
+    ],
+    "start": "18:00",
+    "end": "21:00",
+    "hosts": [
+     "Marcelo Palacios"
+    ]
+   },
+   {
+    "name": "Futbol 910",
+    "days": [
+     "mon"
+    ],
+    "start": "21:00",
+    "end": "00:00",
+    "hosts": [
+     "Hugo Balassone"
+    ]
+   },
+   {
+    "name": "Aca Hay Buen Futbol",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "00:00",
+    "end": "02:00",
+    "hosts": [
+     "Equipo La Red"
+    ]
+   },
+   {
+    "name": "El Alargue",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "02:00",
+    "end": "05:00",
+    "hosts": [
+     "Cali Fidalgo"
+    ]
+   },
+   {
+    "name": "Reporter 910",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "05:00",
+    "end": "06:00",
+    "hosts": [
+     "Eduardo Battaglia"
+    ]
+   },
+   {
+    "name": "Vilouta 910",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "06:00",
+    "end": "09:00",
+    "hosts": [
+     "Paulo Vilouta"
+    ]
+   },
+   {
+    "name": "Toti 910",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "09:00",
+    "end": "12:00",
+    "hosts": [
+     "Toti Pasman"
+    ]
+   },
+   {
+    "name": "Lopez 910",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "12:00",
+    "end": "14:00",
+    "hosts": [
+     "Gustavo Lopez"
+    ]
+   },
+   {
+    "name": "Mp 910",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "14:00",
+    "end": "16:00",
+    "hosts": [
+     "Marcelo Palacios"
+    ]
+   },
+   {
+    "name": "Pastor 910",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "16:00",
+    "end": "18:00",
+    "hosts": [
+     "Facundo Pastor"
+    ]
+   },
+   {
+    "name": "Un Buen Momento",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "18:00",
+    "end": "21:00",
+    "hosts": [
+     "Marcelo Palacios"
+    ]
+   },
+   {
+    "name": "Futbol 910",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "21:00",
+    "end": "00:00",
+    "hosts": [
+     "Hugo Balassone"
+    ]
+   }
+  ]
+ },
+ "ar-4c8ba34b76": {
+  "sourceUrl": "https://www.continental.com.ar/programacion",
+  "checkedAt": "2026-11-28T22:42:29Z",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "note": "Grilla publicada por la emisora; indica qué debería estar en el aire, no confirma el contenido actual (mostrar como \"según grilla\").",
+  "programs": [
+   {
+    "name": "Ya fue",
+    "days": [
+     "sun"
+    ],
+    "start": "00:00",
+    "end": "02:00"
+   },
+   {
+    "name": "Música Continental",
+    "days": [
+     "sun"
+    ],
+    "start": "02:00",
+    "end": "06:00"
+   },
+   {
+    "name": "Primera Hora",
+    "days": [
+     "sun"
+    ],
+    "start": "06:00",
+    "end": "08:00"
+   },
+   {
+    "name": "Campeones",
+    "days": [
+     "sun"
+    ],
+    "start": "08:00",
+    "end": "15:00"
+   },
+   {
+    "name": "Transmisiones de Fútbol",
+    "days": [
+     "sun"
+    ],
+    "start": "15:00",
+    "end": "23:59"
+   },
+   {
+    "name": "Un encuentro con la verdad",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "00:00",
+    "end": "01:00"
+   },
+   {
+    "name": "La Charla",
+    "days": [
+     "mon"
+    ],
+    "start": "01:00",
+    "end": "03:00"
+   },
+   {
+    "name": "Resumen Deportivo",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "03:00",
+    "end": "04:00"
+   },
+   {
+    "name": "Un encuentro con la verdad",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "04:00",
+    "end": "05:00"
+   },
+   {
+    "name": "Primera Hora",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "05:00",
+    "end": "07:00"
+   },
+   {
+    "name": "Juntos en Continental",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "07:00",
+    "end": "10:00",
+    "hosts": [
+     "Fernando Carnota",
+     "Osvaldo Granados",
+     "Pablo Di Fonti"
+    ]
+   },
+   {
+    "name": "Mancini 590",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "10:00",
+    "end": "12:00"
+   },
+   {
+    "name": "País Continental",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "12:00",
+    "end": "14:00"
+   },
+   {
+    "name": "Fútbol Continental Primera Edición",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "14:00",
+    "end": "16:00"
+   },
+   {
+    "name": "Di Marco en Continental",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "16:00",
+    "end": "18:00"
+   },
+   {
+    "name": "Pulso Continental",
+    "days": [
+     "mon",
+     "tue",
+     "thu",
+     "fri"
+    ],
+    "start": "18:00",
+    "end": "20:00"
+   },
+   {
+    "name": "Fútbol Continental",
+    "days": [
+     "mon",
+     "tue",
+     "thu",
+     "fri"
+    ],
+    "start": "20:00",
+    "end": "22:00"
+   },
+   {
+    "name": "Santas Brujas",
+    "days": [
+     "mon",
+     "tue",
+     "thu",
+     "fri"
+    ],
+    "start": "22:00",
+    "end": "23:59"
+   },
+   {
+    "name": "Ya fue",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat"
+    ],
+    "start": "01:00",
+    "end": "03:00"
+   },
+   {
+    "name": "Pulso Continental",
+    "days": [
+     "wed"
+    ],
+    "start": "18:00",
+    "end": "19:00"
+   },
+   {
+    "name": "Transmisiones de Fútbol",
+    "days": [
+     "wed"
+    ],
+    "start": "19:00",
+    "end": "23:59"
+   },
+   {
+    "name": "Música Continental",
+    "days": [
+     "fri"
+    ],
+    "start": "03:00",
+    "end": "04:00"
+   },
+   {
+    "name": "Resumen Semanal",
+    "days": [
+     "sat"
+    ],
+    "start": "00:00",
+    "end": "01:00"
+   },
+   {
+    "name": "Música Continental",
+    "days": [
+     "sat"
+    ],
+    "start": "03:00",
+    "end": "06:00"
+   },
+   {
+    "name": "La Hora del Campo",
+    "days": [
+     "sat"
+    ],
+    "start": "06:00",
+    "end": "10:00"
+   },
+   {
+    "name": "Gente de Derecho",
+    "days": [
+     "sat"
+    ],
+    "start": "10:00",
+    "end": "12:00"
+   },
+   {
+    "name": "Sentí Argentina",
+    "days": [
+     "sat"
+    ],
+    "start": "12:00",
+    "end": "15:00"
+   },
+   {
+    "name": "Campeones",
+    "days": [
+     "sat"
+    ],
+    "start": "15:00",
+    "end": "16:00"
+   },
+   {
+    "name": "Transmisiones de Fútbol",
+    "days": [
+     "sat"
+    ],
+    "start": "16:00",
+    "end": "23:59"
+   }
+  ]
+ },
+ "ar-3a9535990e": {
+  "sourceUrl": "https://www.continental.com.ar/programacion",
+  "checkedAt": "2026-11-28T22:42:29Z",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "note": "Grilla publicada por la emisora; indica qué debería estar en el aire, no confirma el contenido actual (mostrar como \"según grilla\").",
+  "programs": [
+   {
+    "name": "Ya fue",
+    "days": [
+     "sun"
+    ],
+    "start": "00:00",
+    "end": "02:00"
+   },
+   {
+    "name": "Música Continental",
+    "days": [
+     "sun"
+    ],
+    "start": "02:00",
+    "end": "06:00"
+   },
+   {
+    "name": "Primera Hora",
+    "days": [
+     "sun"
+    ],
+    "start": "06:00",
+    "end": "08:00"
+   },
+   {
+    "name": "Campeones",
+    "days": [
+     "sun"
+    ],
+    "start": "08:00",
+    "end": "15:00"
+   },
+   {
+    "name": "Transmisiones de Fútbol",
+    "days": [
+     "sun"
+    ],
+    "start": "15:00",
+    "end": "23:59"
+   },
+   {
+    "name": "Un encuentro con la verdad",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "00:00",
+    "end": "01:00"
+   },
+   {
+    "name": "La Charla",
+    "days": [
+     "mon"
+    ],
+    "start": "01:00",
+    "end": "03:00"
+   },
+   {
+    "name": "Resumen Deportivo",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "start": "03:00",
+    "end": "04:00"
+   },
+   {
+    "name": "Un encuentro con la verdad",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "04:00",
+    "end": "05:00"
+   },
+   {
+    "name": "Primera Hora",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "05:00",
+    "end": "07:00"
+   },
+   {
+    "name": "Juntos en Continental",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "07:00",
+    "end": "10:00",
+    "hosts": [
+     "Fernando Carnota",
+     "Osvaldo Granados",
+     "Pablo Di Fonti"
+    ]
+   },
+   {
+    "name": "Mancini 590",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "10:00",
+    "end": "12:00"
+   },
+   {
+    "name": "País Continental",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "12:00",
+    "end": "14:00"
+   },
+   {
+    "name": "Fútbol Continental Primera Edición",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "14:00",
+    "end": "16:00"
+   },
+   {
+    "name": "Di Marco en Continental",
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "start": "16:00",
+    "end": "18:00"
+   },
+   {
+    "name": "Pulso Continental",
+    "days": [
+     "mon",
+     "tue",
+     "thu",
+     "fri"
+    ],
+    "start": "18:00",
+    "end": "20:00"
+   },
+   {
+    "name": "Fútbol Continental",
+    "days": [
+     "mon",
+     "tue",
+     "thu",
+     "fri"
+    ],
+    "start": "20:00",
+    "end": "22:00"
+   },
+   {
+    "name": "Santas Brujas",
+    "days": [
+     "mon",
+     "tue",
+     "thu",
+     "fri"
+    ],
+    "start": "22:00",
+    "end": "23:59"
+   },
+   {
+    "name": "Ya fue",
+    "days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat"
+    ],
+    "start": "01:00",
+    "end": "03:00"
+   },
+   {
+    "name": "Pulso Continental",
+    "days": [
+     "wed"
+    ],
+    "start": "18:00",
+    "end": "19:00"
+   },
+   {
+    "name": "Transmisiones de Fútbol",
+    "days": [
+     "wed"
+    ],
+    "start": "19:00",
+    "end": "23:59"
+   },
+   {
+    "name": "Música Continental",
+    "days": [
+     "fri"
+    ],
+    "start": "03:00",
+    "end": "04:00"
+   },
+   {
+    "name": "Resumen Semanal",
+    "days": [
+     "sat"
+    ],
+    "start": "00:00",
+    "end": "01:00"
+   },
+   {
+    "name": "Música Continental",
+    "days": [
+     "sat"
+    ],
+    "start": "03:00",
+    "end": "06:00"
+   },
+   {
+    "name": "La Hora del Campo",
+    "days": [
+     "sat"
+    ],
+    "start": "06:00",
+    "end": "10:00"
+   },
+   {
+    "name": "Gente de Derecho",
+    "days": [
+     "sat"
+    ],
+    "start": "10:00",
+    "end": "12:00"
+   },
+   {
+    "name": "Sentí Argentina",
+    "days": [
+     "sat"
+    ],
+    "start": "12:00",
+    "end": "15:00"
+   },
+   {
+    "name": "Campeones",
+    "days": [
+     "sat"
+    ],
+    "start": "15:00",
+    "end": "16:00"
+   },
+   {
+    "name": "Transmisiones de Fútbol",
+    "days": [
+     "sat"
+    ],
+    "start": "16:00",
+    "end": "23:59"
+   }
+  ]
+ }
+}
